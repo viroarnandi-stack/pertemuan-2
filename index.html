@@ -1,85 +1,197 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio Pribadi - Viro Putra Arnandi</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio Viro</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <h1>Viro Putra Arnandi</h1>
-    <p>Mahasiswa Sistem Informasi | Calon Web Developer</p>
-    <nav>
-      <a href="#hero">Hero</a> |
-      <a href="#about">About</a> |
-      <a href="#skills">Skill</a> |
-      <a href="#contact">Kontak</a>
-    </nav>
-  </header>
 
-  <main>
-    <section id="hero">
-      <h2>Viro Putra Arnandi</h2>
-      <p>Tagline: Terus belajar membangun web yang bermanfaat dan rapi.</p>
-      <img src="yahaha.jpeg" alt="Foto Profil Viro Putra Arnandi" width="150" />
-    </section>
+    <!-- NAVIGASI -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Viro.</div>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        Halo, saya Viro Putra Arnandi, mahasiswa Sistem Informasi yang sedang belajar dasar-dasar pengembangan web dan version control di Tech Class Web Dev 2026.
-      </p>
-    </section>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <section id="skills">
-      <h2>Tabel Skill</h2>
-      <table border="1">
-        <thead>
-          <tr>
-            <th>No</th>
-            <th>Nama Skill</th>
-            <th>Tingkat Kemahiran</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>1</td>
-            <td>HTML</td>
-            <td>Basic</td>
-          </tr>
-          <tr>
-            <td>2</td>
-            <td>Git &amp; GitHub</td>
-            <td>Basic</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+    <!-- HERO -->
+    <main>
 
-    <section id="contact">
-      <h2>Form Kontak</h2>
-      <form action="#" method="post">
+        <section class="hero" id="home">
+            <h1>Hello, saya Viro Putra Arnandi</h1>
+
+            <p>
+                Saya peserta Tech Class Web Dev 2026
+                dan mahasiswa Sistem Informasi.
+                Saya sedang belajar membuat website
+                menggunakan HTML, CSS, dan teknologi web.
+            </p>
+
+            <a href="#projects" class="btn">
+                Lihat Proyek Saya
+            </a>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+            <h2 class="section-title">Tentang Saya</h2>
+
+            <div class="about-content">
+                <p>
+                    Saya adalah mahasiswa Sistem Informasi
+                    yang tertarik dengan dunia teknologi,
+                    pengembangan website, dan desain digital.
+                    Saya ingin terus belajar dan mengembangkan
+                    kemampuan dalam bidang teknologi informasi.
+                </p>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills" id="skills">
+            <h2 class="section-title">Skill Saya</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Skill</th>
+                        <th>Keterangan</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML</td>
+                        <td>Struktur halaman website</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>CSS</td>
+                        <td>Mengatur tampilan website</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>GitHub</td>
+                        <td>Menyimpan proyek secara online</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects" id="projects">
+            <h2 class="section-title">Proyek Saya</h2>
+
+            <div class="project-container">
+
+                <article class="project-card">
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        Website portofolio pribadi yang dibuat
+                        menggunakan HTML dan CSS.
+                    </p>
+
+                    <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
+                    target="_blank">
+                        Lihat Proyek
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Landing Page</h3>
+
+                    <p>
+                        Halaman website sederhana untuk
+                        memperkenalkan sebuah produk atau layanan.
+                    </p>
+
+                    <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
+                    target="_blank">
+                        Lihat Proyek
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Website Informasi</h3>
+
+                    <p>
+                        Website yang menampilkan informasi
+                        secara sederhana dan mudah dibaca.
+                    </p>
+
+                    <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
+                    target="_blank">
+                        Lihat Proyek
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <h2 class="section-title">Hubungi Saya</h2>
+
+            <form class="contact-form">
+
+                <input
+                    type="text"
+                    name="nama"
+                    placeholder="Nama lengkap"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Alamat email"
+                    required
+                >
+
+                <textarea
+                    name="pesan"
+                    placeholder="Tulis pesan kamu"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Kirim Pesan
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
         <p>
-          <label for="nama">Nama:</label><br />
-          <input type="text" id="nama" name="nama" required />
+            &copy; 2026 Viro Putra Arnandi.
+            Dibuat dengan HTML dan CSS.
         </p>
-        <p>
-          <label for="email">Email:</label><br />
-          <input type="email" id="email" name="email" required />
-        </p>
-        <p>
-          <label for="pesan">Pesan:</label><br />
-          <textarea id="pesan" name="pesan" rows="4" cols="30" required></textarea>
-        </p>
-        <p>
-          <button type="submit">Submit</button>
-        </p>
-      </form>
-    </section>
-  </main>
+    </footer>
 
-  <footer>
-    <p>&copy; 2026 Viro Putra Arnandi - Tech Class Web Dev 2026</p>
-  </footer>
 </body>
 </html>
