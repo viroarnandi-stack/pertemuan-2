@@ -7,8 +7,8 @@
     <title>Portofolio Viro</title>
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
-    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
 
     <!-- CSS External -->
     <link rel="stylesheet" href="style.css">
@@ -17,9 +17,9 @@
 <body>
 
     <!-- NAVIGASI -->
-    <header>
+    <header class="header">
         <nav class="navbar">
-            <div class="logo">Viro.</div>
+            <a href="#home" class="logo">Viro<span>.</span></a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
@@ -28,170 +28,234 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <button type="button" id="theme-toggle" class="theme-button">
+                🌙 Dark Mode
+            </button>
         </nav>
     </header>
 
-    <!-- HERO -->
     <main>
 
+        <!-- HERO -->
         <section class="hero" id="home">
-            <h1>Hello, saya Viro Putra Arnandi</h1>
+            <div class="hero-content">
+                <p class="hero-label">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-            <p>
-                Saya peserta Tech Class Web Dev 2026
-                dan mahasiswa Sistem Informasi.
-                Saya sedang belajar membuat website
-                menggunakan HTML, CSS, dan teknologi web.
-            </p>
+                <h1>
+                    Halo, saya <span>Viro Putra Arnandi</span>
+                </h1>
 
-            <a href="#projects" class="btn">
-                Lihat Proyek Saya
-            </a>
+                <h2>Mahasiswa Sistem Informasi</h2>
+
+                <p class="hero-description">
+                    Saya peserta Tech Class Web Dev 2026 yang sedang
+                    belajar mengembangkan website menggunakan HTML,
+                    CSS, dan JavaScript.
+                </p>
+
+                <a href="#projects" class="btn">
+                    Lihat Proyek Saya →
+                </a>
+            </div>
         </section>
 
         <!-- ABOUT -->
-        <section class="about" id="about">
-            <h2 class="section-title">Tentang Saya</h2>
+        <section class="section about" id="about">
+            <div class="container">
+                <p class="section-label">ABOUT ME</p>
+                <h2 class="section-title">Tentang Saya</h2>
 
-            <div class="about-content">
-                <p>
-                    Saya adalah mahasiswa Sistem Informasi
-                    yang tertarik dengan dunia teknologi,
-                    pengembangan website, dan desain digital.
-                    Saya ingin terus belajar dan mengembangkan
-                    kemampuan dalam bidang teknologi informasi.
-                </p>
+                <div class="about-card">
+                    <p>
+                        Saya adalah mahasiswa Sistem Informasi yang
+                        memiliki ketertarikan pada dunia teknologi,
+                        pengembangan website, dan desain digital.
+                        Saya senang mempelajari hal baru dan terus
+                        mengembangkan kemampuan di bidang teknologi
+                        informasi.
+                    </p>
+                </div>
             </div>
         </section>
 
         <!-- SKILLS -->
-        <section class="skills" id="skills">
-            <h2 class="section-title">Skill Saya</h2>
+        <section class="section skills" id="skills">
+            <div class="container">
+                <p class="section-label">MY ABILITIES</p>
+                <h2 class="section-title">Skills</h2>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>Skill</th>
-                        <th>Keterangan</th>
-                    </tr>
-                </thead>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Skill</th>
+                                <th>Keterangan</th>
+                            </tr>
+                        </thead>
 
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>HTML</td>
-                        <td>Struktur halaman website</td>
-                    </tr>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>HTML</td>
+                                <td>Membuat struktur halaman website</td>
+                            </tr>
 
-                    <tr>
-                        <td>2</td>
-                        <td>CSS</td>
-                        <td>Mengatur tampilan website</td>
-                    </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>CSS</td>
+                                <td>Mengatur desain dan tampilan website</td>
+                            </tr>
 
-                    <tr>
-                        <td>3</td>
-                        <td>GitHub</td>
-                        <td>Menyimpan proyek secara online</td>
-                    </tr>
-                </tbody>
-            </table>
+                            <tr>
+                                <td>3</td>
+                                <td>JavaScript</td>
+                                <td>Menambahkan interaktivitas website</td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>GitHub</td>
+                                <td>Menyimpan dan mengelola proyek</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
         </section>
 
         <!-- PROJECTS -->
-        <section class="projects" id="projects">
-            <h2 class="section-title">Proyek Saya</h2>
+        <section class="section projects" id="projects">
+            <div class="container">
+                <p class="section-label">MY WORK</p>
+                <h2 class="section-title">Proyek Saya</h2>
 
-            <div class="project-container">
+                <div class="project-container">
 
-                <article class="project-card">
-                    <h3>Portfolio Website</h3>
+                    <article class="project-card">
+                        <div class="project-number">01</div>
+                        <h3>Portfolio Website</h3>
 
-                    <p>
-                        Website portofolio pribadi yang dibuat
-                        menggunakan HTML dan CSS.
-                    </p>
+                        <p>
+                            Website portofolio pribadi yang dibuat
+                            menggunakan HTML dan CSS untuk
+                            memperkenalkan diri.
+                        </p>
 
-                    <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
-                    target="_blank">
-                        Lihat Proyek
-                    </a>
-                </article>
+                        <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Lihat Proyek →
+                        </a>
+                    </article>
 
-                <article class="project-card">
-                    <h3>Landing Page</h3>
+                    <article class="project-card">
+                        <div class="project-number">02</div>
+                        <h3>Landing Page</h3>
 
-                    <p>
-                        Halaman website sederhana untuk
-                        memperkenalkan sebuah produk atau layanan.
-                    </p>
+                        <p>
+                            Halaman website sederhana untuk
+                            memperkenalkan produk atau layanan
+                            secara menarik.
+                        </p>
 
-                    <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
-                    target="_blank">
-                        Lihat Proyek
-                    </a>
-                </article>
+                        <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Lihat Proyek →
+                        </a>
+                    </article>
 
-                <article class="project-card">
-                    <h3>Website Informasi</h3>
+                    <article class="project-card">
+                        <div class="project-number">03</div>
+                        <h3>Website Informasi</h3>
 
-                    <p>
-                        Website yang menampilkan informasi
-                        secara sederhana dan mudah dibaca.
-                    </p>
+                        <p>
+                            Website yang menyajikan informasi
+                            secara terstruktur agar mudah
+                            dibaca dan dipahami.
+                        </p>
 
-                    <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
-                    target="_blank">
-                        Lihat Proyek
-                    </a>
-                </article>
+                        <a href="https://github.com/viroarnandi-stack/portofolio-hitlab"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Lihat Proyek →
+                        </a>
+                    </article>
 
+                </div>
             </div>
         </section>
 
         <!-- CONTACT -->
-        <section class="contact" id="contact">
-            <h2 class="section-title">Hubungi Saya</h2>
+        <section class="section contact" id="contact">
+            <div class="container">
+                <p class="section-label">GET IN TOUCH</p>
+                <h2 class="section-title">Hubungi Saya</h2>
 
-            <form class="contact-form">
+                <p class="contact-description">
+                    Punya pertanyaan atau ingin menyapa?
+                    Silakan kirim pesan melalui form berikut.
+                </p>
 
-                <input
-                    type="text"
-                    name="nama"
-                    placeholder="Nama lengkap"
-                    required
-                >
+                <form class="contact-form" id="contact-form">
 
-                <input
-                    type="email"
-                    name="email"
-                    placeholder="Alamat email"
-                    required
-                >
+                    <label for="nama">Nama</label>
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                    >
 
-                <textarea
-                    name="pesan"
-                    placeholder="Tulis pesan kamu"
-                    required
-                ></textarea>
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Masukkan alamat email"
+                        required
+                    >
 
-                <button type="submit" class="btn">
-                    Kirim Pesan
-                </button>
+                    <label for="pesan">Pesan</label>
+                    <textarea
+                        id="pesan"
+                        name="pesan"
+                        rows="5"
+                        placeholder="Tulis pesan kamu di sini"
+                        required
+                    ></textarea>
 
-            </form>
+                    <button type="submit" class="btn submit-button">
+                        Kirim Pesan
+                    </button>
+
+                </form>
+
+                <!-- Pesan konfirmasi -->
+                <p
+                    id="confirmation-message"
+                    class="confirmation-message"
+                    role="status"
+                    aria-live="polite">
+                </p>
+            </div>
         </section>
 
     </main>
 
     <!-- FOOTER -->
-    <footer>
+    <footer class="footer">
         <p>
-            &copy; 2026 Viro Putra Arnandi.
-            Dibuat dengan HTML dan CSS.
+            © 2026 Viro Putra Arnandi.
+            Dibuat dengan HTML, CSS, dan JavaScript.
         </p>
     </footer>
+
+    <!-- JavaScript External -->
+    <script src="script.js"></script>
 
 </body>
 </html>
